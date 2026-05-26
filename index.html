@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vibros Tech – Smart Career Guidance</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ══════════════════ LOGIN PAGE ══════════════════ -->
+<div class="page active" id="login-page">
+  <div class="login-left">
+    <div class="orb orb1"></div><div class="orb orb2"></div><div class="orb orb3"></div>
+    <div class="mascot-wrap">
+      <svg class="mascot-svg" viewBox="0 0 260 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="10" y="295" width="240" height="14" rx="7" fill="#2a2040"/>
+        <rect x="30" y="309" width="8" height="25" rx="4" fill="#2a2040"/>
+        <rect x="222" y="309" width="8" height="25" rx="4" fill="#2a2040"/>
+        <rect x="110" y="260" width="40" height="36" rx="6" fill="#1e1a30"/>
+        <rect x="90" y="288" width="80" height="10" rx="5" fill="#2a2040"/>
+        <rect x="40" y="100" width="180" height="165" rx="18" fill="#1e1a30"/>
+        <rect x="44" y="104" width="172" height="157" rx="15" fill="#12101e"/>
+        <rect x="44" y="104" width="172" height="157" rx="15" fill="url(#screenGrad)" opacity=".85"/>
+        <rect x="60" y="120" width="140" height="125" rx="14" fill="#1a103a"/>
+        <ellipse cx="105" cy="168" rx="22" ry="20" fill="#0f0c22"/>
+        <ellipse cx="155" cy="168" rx="22" ry="20" fill="#0f0c22"/>
+        <ellipse cx="105" cy="168" rx="16" ry="14" fill="url(#eyeGrad)"/>
+        <ellipse cx="155" cy="168" rx="16" ry="14" fill="url(#eyeGrad2)"/>
+        <ellipse cx="99" cy="163" rx="5" ry="4" fill="white" opacity=".7"/>
+        <ellipse cx="149" cy="163" rx="5" ry="4" fill="white" opacity=".7"/>
+        <circle cx="107" cy="170" r="5" fill="#1a0a3e"/>
+        <circle cx="157" cy="170" r="5" fill="#1a0a3e"/>
+        <path d="M100 198 Q130 218 160 198" stroke="#7c5cfc" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+        <ellipse cx="82" cy="192" rx="10" ry="6" fill="#f857a6" opacity=".3"/>
+        <ellipse cx="178" cy="192" rx="10" ry="6" fill="#f857a6" opacity=".3"/>
+        <rect x="127" y="82" width="6" height="22" rx="3" fill="#7c5cfc"/>
+        <circle cx="130" cy="78" r="8" fill="#7c5cfc"/>
+        <circle cx="130" cy="78" r="5" fill="#00e5ff"/>
+        <rect x="18" y="135" width="22" height="40" rx="8" fill="#1e1a30"/>
+        <rect x="220" y="135" width="22" height="40" rx="8" fill="#1e1a30"/>
+        <rect x="22" y="142" width="14" height="8" rx="3" fill="#7c5cfc" opacity=".6"/>
+        <rect x="224" y="142" width="14" height="8" rx="3" fill="#7c5cfc" opacity=".6"/>
+        <path d="M40 220 Q15 230 10 255" stroke="#2a2040" stroke-width="14" stroke-linecap="round"/>
+        <path d="M220 220 Q245 230 250 255" stroke="#2a2040" stroke-width="14" stroke-linecap="round"/>
+        <circle cx="10" cy="258" r="10" fill="#2a2040"/>
+        <circle cx="250" cy="258" r="10" fill="#2a2040"/>
+        <rect x="55" y="278" width="150" height="20" rx="5" fill="#151025"/>
+        <rect x="60" y="281" width="140" height="12" rx="3" fill="#1e1a30"/>
+        <rect x="64" y="283" width="8" height="6" rx="1.5" fill="#2a2240"/>
+        <rect x="75" y="283" width="8" height="6" rx="1.5" fill="#2a2240"/>
+        <rect x="86" y="283" width="8" height="6" rx="1.5" fill="#7c5cfc" opacity=".7"/>
+        <rect x="97" y="283" width="8" height="6" rx="1.5" fill="#2a2240"/>
+        <rect x="108" y="283" width="8" height="6" rx="1.5" fill="#2a2240"/>
+        <rect x="119" y="283" width="30" height="6" rx="1.5" fill="#2a2240"/>
+        <rect x="152" y="283" width="8" height="6" rx="1.5" fill="#2a2240"/>
+        <rect x="163" y="283" width="8" height="6" rx="1.5" fill="#2a2240"/>
+        <rect x="174" y="283" width="8" height="6" rx="1.5" fill="#7c5cfc" opacity=".7"/>
+        <rect x="72" y="130" width="80" height="5" rx="2" fill="#7c5cfc" opacity=".5"/>
+        <rect x="72" y="139" width="55" height="4" rx="2" fill="#00e5ff" opacity=".3"/>
+        <defs>
+          <radialGradient id="screenGrad" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#7c5cfc" stop-opacity=".15"/>
+            <stop offset="100%" stop-color="#00e5ff" stop-opacity=".05"/>
+          </radialGradient>
+          <radialGradient id="eyeGrad" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#00e5ff"/>
+            <stop offset="100%" stop-color="#7c5cfc"/>
+          </radialGradient>
+          <radialGradient id="eyeGrad2" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#f857a6"/>
+            <stop offset="100%" stop-color="#7c5cfc"/>
+          </radialGradient>
+        </defs>
+      </svg>
+      <div class="mascot-label">✦ Your Career Companion ✦</div>
+      <div class="tagline-left">Hi! I'm VIRA — your smart guide<br>for the next chapter of your journey 🎓</div>
+    </div>
+  </div>
+
+  <div class="login-right">
+    <div class="login-box">
+      <div class="login-logo">
+        <div class="logo-icon">🚀</div>
+        <div class="logo-text">Vibros<span>Tech</span></div>
+      </div>
+      <div class="login-title">Welcome Back 👋</div>
+      <div class="login-sub">Login to explore your career path after 2nd PUC</div>
+      <div class="form-group">
+        <label>Full Name</label>
+        <input type="text" id="login-name" placeholder="e.g. Arjun Sharma" />
+      </div>
+      <div class="form-group">
+        <label>Email / Username</label>
+        <input type="email" id="login-email" placeholder="you@example.com" />
+      </div>
+      <div class="form-group">
+        <label>Password</label>
+        <input type="password" id="login-pass" placeholder="••••••••" />
+      </div>
+      <button class="btn-primary" onclick="goToDetails()">Get Started →</button>
+      <div class="login-footer">New here? <a href="#">Create free account</a></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════ STUDENT DETAILS PAGE ══════════════════ -->
+<div class="page" id="details-page" style="background:radial-gradient(ellipse at top,#1a0a2e 0%,#0a0a12 60%);flex-direction:column;align-items:center;justify-content:center;padding:2rem;">
+  <div class="details-box">
+    <h2>🎓 Your Profile</h2>
+    <p>Fill in your 2nd PUC details so we can suggest the best courses for you.</p>
+    <div class="form-group">
+      <label>Full Name</label>
+      <input type="text" id="d-name" placeholder="Your name" />
+    </div>
+    <div class="form-row">
+      <div class="form-group">
+        <label>2nd PUC Stream</label>
+        <select id="d-stream">
+          <option value="">Select Stream</option>
+          <option value="science">Science (PCMB / PCMC)</option>
+          <option value="commerce">Commerce (CEBA / SEBA)</option>
+          <option value="arts">Arts / Humanities</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Percentage / CGPA</label>
+        <input type="number" id="d-marks" placeholder="e.g. 85" min="0" max="100"/>
+      </div>
+    </div>
+    <div class="form-group">
+      <label>Subjects Studied</label>
+      <input type="text" id="d-subjects" placeholder="e.g. Physics, Chemistry, Maths, Biology"/>
+    </div>
+    <div class="form-group">
+      <label>Career Interest</label>
+      <select id="d-interest">
+        <option value="">Select Interest</option>
+        <option value="tech">Technology / Computers</option>
+        <option value="business">Business / Management</option>
+        <option value="design">Design / Creative</option>
+        <option value="medical">Medical / Healthcare</option>
+        <option value="law">Law / Civil Services</option>
+      </select>
+    </div>
+    <button class="btn-primary" onclick="findCourses()">Find My Courses 🔍</button>
+  </div>
+</div>
+
+<!-- ══════════════════ APP SHELL ══════════════════ -->
+<div id="p-app">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="sb-head">
+      <div class="sidebar-logo">
+        <div class="logo-icon-sm">🚀</div>
+        <span>Vibros<b>Tech</b></span>
+      </div>
+    </div>
+    <nav class="sb-nav">
+      <div class="nav-label">Main</div>
+      <button class="nav-item active" onclick="nav('home',this)"><span class="icon">🏠</span> Home</button>
+      <button class="nav-item" onclick="nav('courses',this)"><span class="icon">📚</span> Course Finder ⭐</button>
+      <button class="nav-item" onclick="nav('quiz',this)"><span class="icon">🤖</span> Career Quiz <span class="nav-badge">AI</span></button>
+      <div class="nav-label">Placement</div>
+      <button class="nav-item" onclick="nav('tracker',this)"><span class="icon">✅</span> Placement Tracker</button>
+      <button class="nav-item" onclick="nav('analytics',this)"><span class="icon">📊</span> Analytics</button>
+      <button class="nav-item" onclick="nav('goals',this)"><span class="icon">🎯</span> Goals <span class="nav-badge">4</span></button>
+      <div class="nav-label">Account</div>
+      <button class="nav-item" onclick="nav('profile',this)"><span class="icon">👤</span> Profile</button>
+    </nav>
+    <div class="sb-foot">
+      <div class="user-chip-sb">
+        <div class="avatar">👤</div>
+        <div>
+          <div class="name" id="sidebar-name">Student</div>
+          <div class="role">2nd PUC Graduate</div>
+        </div>
+      </div>
+      <button class="dark-row" onclick="toggleDark()">
+        <span style="display:flex;align-items:center;gap:8px;color:var(--muted)">🌙 Dark Mode</span>
+        <div class="ds-switch on" id="ds"><div class="ds-knob"></div></div>
+      </button>
+    </div>
+  </aside>
+
+  <!-- TOPBAR -->
+  <header class="topbar">
+    <div class="tb-left">
+      <div>
+        <div class="tb-page-label" id="tb-label">Dashboard</div>
+        <div class="tb-breadcrumb" id="tb-date"></div>
+      </div>
+    </div>
+    <div class="tb-right">
+      <div style="position:relative">
+        <button class="ib" onclick="toggleNotif()" id="bell-btn" style="border:1px solid var(--border);background:var(--card)">
+          🔔<span class="ib-dot"></span>
+        </button>
+        <div class="notif-panel" id="notif-panel">
+          <div class="np-head">Notifications <span style="font-size:11px;color:var(--muted)">4 new</span></div>
+          <div class="np-item np-new"><div class="np-msg">🎓 New course added: B.Sc Data Science</div><div class="np-time">10 min ago</div></div>
+          <div class="np-item np-new"><div class="np-msg">✅ Your SQL mock test score: 90%</div><div class="np-time">1 hr ago</div></div>
+          <div class="np-item np-new"><div class="np-msg">🎯 Complete 3 more goals to hit your weekly target!</div><div class="np-time">Today, 9 AM</div></div>
+          <div class="np-item np-new"><div class="np-msg">💡 Resume tip: Add your GitHub profile link</div><div class="np-time">Yesterday</div></div>
+          <div class="np-item"><div class="np-msg">New mock test: System Design Basics</div><div class="np-time">2 days ago</div></div>
+        </div>
+      </div>
+      <div class="tb-user-chip" onclick="nav('profile',null)">
+        <div class="tb-av" id="tb-av-init">AK</div>
+        <span class="tb-name" id="tb-user-name">Arjun K.</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main class="main">
+
+    <!-- ─── HOME ─── -->
+    <div id="pg-home" class="pg on">
+      <div class="hero-banner">
+        <div>
+          <div class="hb-title" id="home-greeting">Welcome back, Arjun! 🚀</div>
+          <div class="hb-sub">You're 72% through your placement prep. Keep pushing!</div>
+          <div class="hb-actions">
+            <button class="hb-btn-p" onclick="nav('courses',document.querySelector('[onclick*=courses]'))">Explore Courses</button>
+            <button class="hb-btn-o" onclick="nav('quiz',document.querySelector('[onclick*=quiz]'))">Take Career Quiz</button>
+          </div>
+        </div>
+        <div class="hb-right">
+          <div class="hb-streak">
+            <div class="hb-streak-n">24</div>
+            <div class="hb-streak-l">Day Streak 🔥</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="g4" style="margin-bottom:18px">
+        <div class="stat-c"><div class="stat-ico si-blue">✅</div><div><div class="stat-lbl">Tests Done</div><div class="stat-val">12</div><div class="stat-ch up">↑ 4 this week</div></div></div>
+        <div class="stat-c"><div class="stat-ico si-green">📈</div><div><div class="stat-lbl">Avg Score</div><div class="stat-val">73%</div><div class="stat-ch up">↑ 5%</div></div></div>
+        <div class="stat-c"><div class="stat-ico si-amber">⏱</div><div><div class="stat-lbl">Study Hours</div><div class="stat-val">68h</div><div class="stat-ch up">↑ 12h</div></div></div>
+        <div class="stat-c"><div class="stat-ico si-violet">📄</div><div><div class="stat-lbl">Resume Score</div><div class="stat-val">82</div><div class="stat-ch down">2 tips pending</div></div></div>
+      </div>
+
+      <div class="g2">
+        <div class="card">
+          <div class="ch"><span class="ct">Recommended Courses</span><button class="ca" onclick="nav('courses',document.querySelector('[onclick*=courses]'))">View All</button></div>
+          <div class="rec-scroll" id="home-rec"></div>
+        </div>
+        <div class="card">
+          <div class="ch"><span class="ct">This Week's Progress</span></div>
+          <div style="position:relative;height:180px"><canvas id="homeChart"></canvas></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ─── COURSE FINDER ─── -->
+    <div id="pg-courses" class="pg">
+      <div id="course-list">
+        <div class="cf-hero">
+          <div class="cf-hero-title">Find Your Perfect Course 🎓</div>
+          <div class="cf-hero-sub">Explore 300+ courses after 2nd PUC · Filter by stream, type, and career goal</div>
+          <div class="cf-search-row">
+            <input class="cf-search-input" id="cf-search" placeholder="🔍  Search courses, e.g. BCA, BTech, MBBS..." oninput="filterCourses()">
+            <select class="cf-select" id="cf-stream" onchange="filterCourses()">
+              <option value="">All Streams</option>
+              <option value="Science">Science</option>
+              <option value="Commerce">Commerce</option>
+              <option value="Arts">Arts</option>
+            </select>
+            <select class="cf-select" id="cf-type" onchange="filterCourses()">
+              <option value="">All Types</option>
+              <option value="Degree">Degree</option>
+              <option value="Diploma">Diploma</option>
+              <option value="Certification">Certification</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="cf-filters">
+          <button class="cf-filter-btn on" onclick="setStreamFilter('')">All</button>
+          <button class="cf-filter-btn" onclick="setStreamFilter('Science')">Science</button>
+          <button class="cf-filter-btn" onclick="setStreamFilter('Commerce')">Commerce</button>
+          <button class="cf-filter-btn" onclick="setStreamFilter('Arts')">Arts</button>
+          <button class="cf-filter-btn" onclick="setStreamFilter('Technology')">Technology</button>
+          <button class="cf-filter-btn" onclick="setStreamFilter('Medical')">Medical</button>
+        </div>
+
+        <div class="rec-banner">
+          <div class="rec-icon">🤖</div>
+          <div class="rec-text">
+            <strong id="rec-title">Based on your profile, BCA is a great fit for you!</strong>
+            <span id="rec-sub">Science stream · 85%+ marks · Tech interest detected</span>
+          </div>
+        </div>
+
+        <div class="tracker-row">
+          <div class="tracker-card"><div class="t-label">Courses Explored</div><div class="t-value" style="color:var(--accent)">3 / 6</div><div class="t-bar"><div class="t-bar-fill" style="width:50%;background:linear-gradient(90deg,var(--accent),var(--accent2))"></div></div></div>
+          <div class="tracker-card"><div class="t-label">Profile Completeness</div><div class="t-value" style="color:var(--success)">80%</div><div class="t-bar"><div class="t-bar-fill" style="width:80%;background:linear-gradient(90deg,var(--success),var(--accent3))"></div></div></div>
+          <div class="tracker-card"><div class="t-label">Mock Tests Done</div><div class="t-value" style="color:var(--accent2)">4 / 7</div><div class="t-bar"><div class="t-bar-fill" style="width:57%;background:var(--accent2)"></div></div></div>
+        </div>
+
+        <div style="margin-bottom:12px"><div style="font-size:12px;color:var(--muted)" id="cf-count">Showing all courses</div></div>
+        <div class="ga" id="course-grid"></div>
+
+        <div class="card" style="margin-top:22px">
+          <div class="ch"><span class="ct">✨ Recommended for You</span></div>
+          <div style="font-size:13px;color:var(--muted);margin-bottom:14px">Based on your profile</div>
+          <div class="rec-scroll" id="rec-row"></div>
+        </div>
+      </div>
+
+      <div id="course-detail">
+        <button class="cd-back" onclick="closeCourseDetail()">← Back to Course Finder</button>
+        <div id="cd-content"></div>
+      </div>
+    </div>
+
+    <!-- ─── QUIZ ─── -->
+    <div id="pg-quiz" class="pg">
+      <div class="ph"><h1>Which Course Is Best For Me? 🤖</h1><p>Answer 5 quick questions — get AI-powered career recommendations tailored just for you.</p></div>
+      <div class="quiz-wrap"><div id="quiz-body"></div></div>
+    </div>
+
+    <!-- ─── PLACEMENT TRACKER ─── -->
+    <div id="pg-tracker" class="pg">
+      <div class="ph"><h1>Placement Tracker</h1><p>Practice, upload your resume, and track your mock test scores.</p></div>
+      <div class="g2" style="margin-bottom:18px">
+        <div class="card">
+          <div class="ch"><span class="ct">Resume</span></div>
+          <div class="upz" onclick="fakeUpload()">
+            <div class="upz-icon"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M24 8v26M14 18l10-10 10 10" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 38h32" stroke-linecap="round"/></svg></div>
+            <div style="font-size:14px;font-weight:600;color:var(--text);margin-bottom:4px">Drop your resume here</div>
+            <div style="font-size:12px;color:var(--muted)">PDF, DOC up to 5 MB</div>
+            <button class="btn btn-p btn-sm" style="margin-top:12px" type="button">Browse File</button>
+          </div>
+          <div id="resume-file" style="display:flex;align-items:center;gap:12px;padding:12px;border-radius:10px;background:rgba(124,92,252,0.07);border:1px solid var(--border);margin-top:14px">
+            <span style="font-size:1.5rem">📄</span>
+            <div style="flex:1"><div style="font-size:13px;font-weight:600;color:var(--text)">Arjun_Kumar_Resume.pdf</div><div style="font-size:11px;color:var(--muted)">2 days ago · 1.2 MB</div></div>
+            <button class="btn btn-o btn-sm">View</button>
+            <button class="btn btn-p btn-sm" onclick="fakeUpload()">Update</button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="ch"><span class="ct">Resume Score</span></div>
+          <div style="text-align:center;padding:10px 0 18px">
+            <div style="position:relative;display:inline-block;width:130px;height:130px">
+              <canvas id="resumeDonut"></canvas>
+              <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);text-align:center">
+                <div style="font-family:var(--font-head);font-size:28px;font-weight:900;color:var(--text)">82</div>
+                <div style="font-size:11px;color:var(--muted)">/100</div>
+              </div>
+            </div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:9px">
+            <div><div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:3px"><span style="color:var(--muted)">Formatting</span><span style="font-weight:700;color:var(--text)">90%</span></div><div class="ptrack"><div class="pfill" style="width:90%;background:linear-gradient(90deg,var(--success),var(--accent3))"></div></div></div>
+            <div><div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:3px"><span style="color:var(--muted)">Skills Match</span><span style="font-weight:700;color:var(--text)">76%</span></div><div class="ptrack"><div class="pfill" style="width:76%"></div></div></div>
+            <div><div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:3px"><span style="color:var(--muted)">Keywords</span><span style="font-weight:700;color:var(--text)">68%</span></div><div class="ptrack"><div class="pfill" style="width:68%;background:linear-gradient(90deg,orange,#fbbf24)"></div></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="ch"><span class="ct">Mock Tests</span><button class="ca">View All</button></div>
+        <div class="ga" id="test-grid"></div>
+      </div>
+    </div>
+
+    <!-- ─── ANALYTICS ─── -->
+    <div id="pg-analytics" class="pg">
+      <div class="ph"><h1>Analytics</h1><p>Deep insights into your preparation journey.</p></div>
+      <div class="g4" style="margin-bottom:18px">
+        <div class="stat-c"><div class="stat-ico si-blue">📈</div><div><div class="stat-lbl">Overall Score</div><div class="stat-val">73%</div><div class="stat-ch up">↑ 8% vs last month</div></div></div>
+        <div class="stat-c"><div class="stat-ico si-cyan">⏱</div><div><div class="stat-lbl">Study Hours</div><div class="stat-val">68h</div><div class="stat-ch up">↑ 12h</div></div></div>
+        <div class="stat-c"><div class="stat-ico si-green">🎯</div><div><div class="stat-lbl">Accuracy</div><div class="stat-val">68%</div><div class="stat-ch up">↑ 3%</div></div></div>
+        <div class="stat-c"><div class="stat-ico si-amber">✅</div><div><div class="stat-lbl">Tests Done</div><div class="stat-val">12</div><div class="stat-ch up">↑ 4 this week</div></div></div>
+      </div>
+      <div class="g2" style="margin-bottom:18px">
+        <div class="card"><div class="ch"><span class="ct">Score Trend (8 Weeks)</span></div><div style="height:200px"><canvas id="scoreChart"></canvas></div></div>
+        <div class="card"><div class="ch"><span class="ct">Topic Radar</span></div><div style="height:200px"><canvas id="radarChart"></canvas></div></div>
+      </div>
+      <div class="g2">
+        <div class="card">
+          <div class="ch"><span class="ct">⚠ Weak Areas</span></div>
+          <div>
+            <span style="display:inline-flex;padding:6px 12px;border-radius:20px;background:rgba(248,87,166,0.15);color:var(--accent2);font-size:12px;font-weight:600;margin:3px">OS Concepts</span>
+            <span style="display:inline-flex;padding:6px 12px;border-radius:20px;background:rgba(248,87,166,0.15);color:var(--accent2);font-size:12px;font-weight:600;margin:3px">Probability</span>
+            <span style="display:inline-flex;padding:6px 12px;border-radius:20px;background:rgba(248,87,166,0.15);color:var(--accent2);font-size:12px;font-weight:600;margin:3px">Dynamic Programming</span>
+            <span style="display:inline-flex;padding:6px 12px;border-radius:20px;background:rgba(248,87,166,0.15);color:var(--accent2);font-size:12px;font-weight:600;margin:3px">System Design</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="ch"><span class="ct">✅ Strong Areas</span></div>
+          <div>
+            <span style="display:inline-flex;padding:6px 12px;border-radius:20px;background:rgba(45,255,178,0.12);color:var(--success);font-size:12px;font-weight:600;margin:3px">Arrays & Strings</span>
+            <span style="display:inline-flex;padding:6px 12px;border-radius:20px;background:rgba(45,255,178,0.12);color:var(--success);font-size:12px;font-weight:600;margin:3px">SQL</span>
+            <span style="display:inline-flex;padding:6px 12px;border-radius:20px;background:rgba(45,255,178,0.12);color:var(--success);font-size:12px;font-weight:600;margin:3px">OOPs</span>
+            <span style="display:inline-flex;padding:6px 12px;border-radius:20px;background:rgba(45,255,178,0.12);color:var(--success);font-size:12px;font-weight:600;margin:3px">Networking</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ─── GOALS ─── -->
+    <div id="pg-goals" class="pg">
+      <div class="ph"><h1>Goals Tracker</h1><p>Set targets, stay consistent, and track your discipline.</p></div>
+      <div class="g2">
+        <div class="card"><div class="ch"><span class="ct">Daily Goals</span></div><div id="daily-list"></div><div class="add-g-row"><input class="add-g-inp" id="daily-inp" placeholder="New daily goal..."><button class="add-g-btn" onclick="addGoal('daily')">+ Add</button></div></div>
+        <div class="card"><div class="ch"><span class="ct">Weekly Goals</span></div><div id="weekly-list"></div><div class="add-g-row"><input class="add-g-inp" id="weekly-inp" placeholder="New weekly goal..."><button class="add-g-btn" onclick="addGoal('weekly')">+ Add</button></div></div>
+      </div>
+      <div class="card" style="margin-top:18px"><div class="ch"><span class="ct">Completion Overview</span></div><div style="height:150px"><canvas id="goalChart"></canvas></div></div>
+    </div>
+
+    <!-- ─── PROFILE ─── -->
+    <div id="pg-profile" class="pg">
+      <div class="ph"><h1>Profile</h1><p>Your account and progress overview.</p></div>
+      <div class="profile-hero">
+        <div class="p-av" id="prof-av">AK</div>
+        <div style="flex:1">
+          <div class="p-name" id="prof-name">Arjun Kumar</div>
+          <div class="p-role" id="prof-role">2nd PUC Science (PCM) · Bengaluru, Karnataka</div>
+          <div class="p-stats">
+            <div class="p-stat"><div class="p-stat-n">12</div><div class="p-stat-l">Tests Done</div></div>
+            <div class="p-stat"><div class="p-stat-n">24</div><div class="p-stat-l">Day Streak</div></div>
+            <div class="p-stat"><div class="p-stat-n">8</div><div class="p-stat-l">Goals Done</div></div>
+            <div class="p-stat"><div class="p-stat-n">73%</div><div class="p-stat-l">Avg Score</div></div>
+          </div>
+        </div>
+        <button class="btn btn-o">Edit Profile</button>
+      </div>
+      <div class="g2">
+        <div class="card">
+          <div class="ch"><span class="ct">Stream & Interests</span></div>
+          <div style="display:flex;flex-direction:column;gap:12px">
+            <div style="display:flex;justify-content:space-between;font-size:13px;padding:10px 0;border-bottom:1px solid var(--border)"><span style="color:var(--muted)">Current Stream</span><span style="font-weight:600;color:var(--text)" id="prof-stream">Science (PCM)</span></div>
+            <div style="display:flex;justify-content:space-between;font-size:13px;padding:10px 0;border-bottom:1px solid var(--border)"><span style="color:var(--muted)">Target Course</span><span style="font-weight:600;color:var(--text)">B.Tech CSE</span></div>
+            <div style="display:flex;justify-content:space-between;font-size:13px;padding:10px 0;border-bottom:1px solid var(--border)"><span style="color:var(--muted)">Target College</span><span style="font-weight:600;color:var(--text)">IIT / NIT</span></div>
+            <div style="display:flex;justify-content:space-between;font-size:13px;padding:10px 0"><span style="color:var(--muted)">Exam Preparing</span><span style="font-weight:600;color:var(--text)">JEE Mains 2025</span></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="ch"><span class="ct">Achievements</span></div>
+          <div style="display:flex;flex-direction:column;gap:12px">
+            <div style="display:flex;align-items:center;gap:12px;padding:10px;border-radius:10px;background:rgba(124,92,252,0.07)"><span style="font-size:24px">🔥</span><div><div style="font-size:13px;font-weight:700;color:var(--text)">24-Day Streak</div><div style="font-size:11px;color:var(--muted)">Consistent learner</div></div><span class="badge b-amber" style="margin-left:auto">Earned</span></div>
+            <div style="display:flex;align-items:center;gap:12px;padding:10px;border-radius:10px;background:rgba(124,92,252,0.07)"><span style="font-size:24px">🏆</span><div><div style="font-size:13px;font-weight:700;color:var(--text)">SQL Master</div><div style="font-size:11px;color:var(--muted)">Scored 90% in SQL test</div></div><span class="badge b-green" style="margin-left:auto">Earned</span></div>
+            <div style="display:flex;align-items:center;gap:12px;padding:10px;border-radius:10px;background:rgba(124,92,252,0.07)"><span style="font-size:24px">📄</span><div><div style="font-size:13px;font-weight:700;color:var(--text)">Resume Ready</div><div style="font-size:11px;color:var(--muted)">Uploaded & scored</div></div><span class="badge b-blue" style="margin-left:auto">Earned</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<!-- Toast -->
+<div class="toast" id="toast"></div>
+
+<script src="js/data.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/quiz.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
